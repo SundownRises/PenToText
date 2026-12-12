@@ -12,8 +12,8 @@ android {
         applicationId = "app.pentotext"
         minSdk = 30
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
         // arm64 for the tablet; x86_64 only so the APK also runs in the Android emulator.
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
     }
