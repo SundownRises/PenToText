@@ -12,6 +12,7 @@ Excalidraw text in the hand-drawn Excalifont, in the same spot and at the same s
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack-Compose-4285F4?logo=jetpackcompose&logoColor=white)](#-how-it-works)
 [![Excalidraw built in](https://img.shields.io/badge/Excalidraw-built%20in-6965DB)](#-excalidraw-is-built-in)
 [![Works offline](https://img.shields.io/badge/works-100%25%20offline-success)](#-privacy)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
 
 [**⬇️ Download the APK**](https://github.com/SundownRises/PenToText/releases/latest) · [Quick start](#-quick-start) · [How it works](#-how-it-works) · [Build from source](#-build-from-source)
 
@@ -217,6 +218,11 @@ Issues and pull requests are welcome. Especially useful:
 - [**AndroidX Graphics**](https://developer.android.com/jetpack/androidx/releases/graphics): low-latency front-buffered rendering.
 
 Pen to Text is an independent project and isn't affiliated with Excalidraw.
+
+## 📄 Licence
+
+Pen to Text is released under the [MIT licence](LICENSE). The bundled Excalidraw, Excalifont and other fonts keep
+their own licences, listed above and in [`licenses/`](licenses/).
 
 ---
 
