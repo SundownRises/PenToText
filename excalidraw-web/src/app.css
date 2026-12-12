@@ -1,0 +1,55 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overscroll-behavior: none;
+}
+
+.pt-convert {
+  height: 2.25rem;
+  padding: 0 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: #6965db;
+  color: #fff;
+  font: 600 0.95rem system-ui, sans-serif;
+  white-space: nowrap;
+}
+
+.pt-convert:disabled {
+  opacity: 0.6;
+}
+
+.pt-alts {
+  position: absolute;
+  left: 50%;
+  bottom: 4.5rem;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+  font: 0.9rem system-ui, sans-serif;
+  color: #555;
+}
+
+.pt-alts button {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #c9c8f5;
+  border-radius: 0.5rem;
+  background: #f5f5ff;
+  font: 1.2rem Excalifont, system-ui, sans-serif;
+  color: #1e1e1e;
+}
+
+.pt-alts .pt-close {
+  border: none;
+  background: none;
+  font: 1.1rem system-ui, sans-serif;
+  color: #888;
+}
