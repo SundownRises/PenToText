@@ -10,8 +10,10 @@ import {
 } from "@excalidraw/excalidraw";
 import "@excalidraw/excalidraw/index.css";
 import "./app.css";
+import "./strokeWidths.jsx";
 
 const STORAGE_KEY = "pentotext.scene";
+const STROKE_WIDTH_KEY = "pentotext.strokeWidth";
 
 /** Native side (Kotlin). Missing when the page is opened in an ordinary browser. */
 const bridge = window.PenBridge;
@@ -33,12 +35,20 @@ function ask(method, payload) {
 }
 
 function loadSaved() {
+  let scene = null;
   try {
     const data = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    return data ? { elements: data.elements ?? [], appState: data.appState ?? {}, files: data.files ?? {} } : null;
+    if (data) scene = { elements: data.elements ?? [], appState: data.appState ?? {}, files: data.files ?? {} };
   } catch {
-    return null;
+    // Unreadable save: start with an empty canvas.
   }
+  // Excalidraw's saved scene doesn't include tool settings, so the chosen stroke width is kept apart.
+  const strokeWidth = Number(localStorage.getItem(STROKE_WIDTH_KEY));
+  if (strokeWidth > 0) {
+    scene ??= { elements: [], appState: {}, files: {} };
+    scene.appState = { ...scene.appState, currentItemStrokeWidth: strokeWidth };
+  }
+  return scene;
 }
 
 const isInk = (el) => el.type === "freedraw" && !el.isDeleted;
@@ -96,6 +106,7 @@ export default function App() {
     clearTimeout(saveTimer.current);
     saveTimer.current = setTimeout(() => {
       try {
+        localStorage.setItem(STROKE_WIDTH_KEY, String(appState.currentItemStrokeWidth));
         localStorage.setItem(STORAGE_KEY, serializeAsJSON(elements, appState, files, "local"));
       } catch {
         // Storage full: the drawing stays on screen; "Save to tablet" still works.

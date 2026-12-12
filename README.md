@@ -40,6 +40,7 @@ writing into real text with one tap. It stays editable, searchable and tidy, and
 - 🔤 **Excalifont everywhere.** Converted text uses Excalidraw's own hand-drawn font, so it matches your sketch.
 - 🤔 **"Did you mean…?"** Pick from alternative readings with one tap, or hit Undo to get your ink back.
 - 🖼️ **Your drawings stay drawings.** Sketches already on the canvas, or from a file you open, are never converted unless you select them.
+- 🖋️ **Fine pen widths.** Three extra-thin stroke widths for neat, notebook-like handwriting.
 - 🎯 **Convert selection.** Select any strokes with the arrow tool and convert just those.
 - ✈️ **100% offline and private.** Recognition runs on the device. No account, no cloud, no tracking.
 - 🪟 **Floating pad for every other app.** Write into notes, documents or chat via a draggable pad that floats over any app.
@@ -91,6 +92,7 @@ It's the Excalidraw you know, plus a purple **Convert to text** button and three
 | Action | How |
 |---|---|
 | **Write** | The pencil is selected on launch, in pen mode. Write anywhere, at any size. |
+| **Pen thickness** | Six stroke widths: Excalidraw's three plus three finer ones (*Hairline*, *Extra thin*, *Very thin*) on the first row. Your choice is remembered. |
 | **Convert** | Tap **Convert to text**. Everything written since you opened the canvas becomes text, in place. Separate patches of writing become separate text elements. |
 | **Fix a word** | After converting a single line, a **Did you mean** bar appears. Tap a suggestion, or double-tap the text to edit it. |
 | **Get your ink back** | Press **Undo**. |

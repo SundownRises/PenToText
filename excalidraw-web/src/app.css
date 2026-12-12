@@ -6,6 +6,12 @@ body,
   overscroll-behavior: none;
 }
 
+/* Six stroke widths: the three thinner ones on the first row, Excalidraw's own on the second. */
+.excalidraw .buttonList:has([data-testid="strokeWidth-hairline"]) {
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+}
+
 .pt-convert {
   height: 2.25rem;
   padding: 0 1rem;
